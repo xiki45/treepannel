@@ -520,6 +520,32 @@
         ]
       },
       {
+        "name": "中转站检测",
+        "children": [
+          {
+            "name": "bazaarlink",
+            "url": "https://bazaarlink.ai/zh-CN"
+          }
+        ]
+      },
+      {
+        "name": "AI聚合网关",
+        "children": [
+          {
+            "name": "OmniRoute",
+            "url": "https://github.com/diegosouzapw/OmniRoute"
+          },
+          {
+            "name": "9router",
+            "url": "https://github.com/decolua/9router"
+          },
+          {
+            "name": "CPA",
+            "url": "https://github.com/router-for-me/CLIProxyAPI"
+          }
+        ]
+      },
+      {
         "name": "AI竞技场",
         "children": [
           {
