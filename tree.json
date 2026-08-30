@@ -105,6 +105,19 @@
             "url": "https://github.com/kaloscope/kaloscope"
           }
         ]
+      },
+      {
+        "name": "BOOK",
+        "children": [
+          {
+            "name": "Zlibrary-1",
+            "url": "https://zh.z-lib.by/"
+          },
+          {
+            "name": "Z",
+            "url": "https://z-lib.by/"
+          }
+        ]
       }
     ]
   },
@@ -206,11 +219,20 @@
     "name": "冲浪",
     "children": [
       {
-        "name": "域名",
+        "name": "域名服务商",
         "children": [
           {
             "name": "spaceship",
             "url": "https://www.spaceship.com/zh/"
+          }
+        ]
+      },
+      {
+        "name": "CDN",
+        "children": [
+          {
+            "name": "Cloudflare",
+            "url": "https://www.cloudflare.com/"
           }
         ]
       },
@@ -503,15 +525,11 @@
     "name": "AI",
     "children": [
       {
-        "name": "中转站",
+        "name": "AI中转站",
         "children": [
           {
             "name": "神隐AI",
             "url": "https://shenwenai.com/"
-          },
-          {
-            "name": "代码狗中转站",
-            "url": "https://ai.codepup.cn/"
           },
           {
             "name": "openmodel",
@@ -520,11 +538,15 @@
         ]
       },
       {
-        "name": "中转站检测",
+        "name": "AI中转站检测",
         "children": [
           {
             "name": "bazaarlink",
             "url": "https://bazaarlink.ai/zh-CN"
+          },
+          {
+            "name": "禾维 AI",
+            "url": "https://www.hvoyai.com/"
           }
         ]
       },
@@ -542,6 +564,78 @@
           {
             "name": "CPA",
             "url": "https://github.com/router-for-me/CLIProxyAPI"
+          }
+        ]
+      },
+      {
+        "name": "AI中转分发",
+        "children": [
+          {
+            "name": "Newapi",
+            "url": "https://github.com/QuantumNous/new-api"
+          },
+          {
+            "name": "Sub2api",
+            "url": "https://github.com/Wei-Shaw/sub2api"
+          },
+          {
+            "name": "Oneapi",
+            "url": "https://github.com/songquanpeng/one-api"
+          },
+          {
+            "name": "Metapi-中转站的中转",
+            "url": "https://github.com/cita-777/metapi"
+          }
+        ]
+      },
+      {
+        "name": "AI search",
+        "children": [
+          {
+            "name": "Tavily",
+            "url": "https://www.tavily.com/"
+          },
+          {
+            "name": "Brave search api",
+            "url": "https://brave.com/search/api/"
+          },
+          {
+            "name": "exa search api",
+            "url": "https://exa.ai/docs/reference/team-management/get-api-key"
+          }
+        ]
+      },
+      {
+        "name": "AI agent",
+        "children": [
+          {
+            "name": "Qoder",
+            "url": "https://qoder.com/zh"
+          },
+          {
+            "name": "Workbuddy",
+            "url": "https://www.workbuddy.cn/"
+          },
+          {
+            "name": "Codex",
+            "url": "https://openai.com/zh-Hans-CN/codex/"
+          },
+          {
+            "name": "Opencode",
+            "url": "https://opencode.ai/zh"
+          },
+          {
+            "name": "Command code",
+            "url": "https://commandcode.ai/"
+          }
+        ]
+      },
+      {
+        "name": "AI图像视频工作台",
+        "children": [
+          {
+            "name": "天工工作台",
+            "url": "https://www.skyproduction.cn/"
           }
         ]
       },
@@ -566,6 +660,32 @@
       {
         "name": "视频教程文档",
         "url": "https://codebuddy.work/agents/share/zLTxdrAdByWAYlCEkhpLzNL5_yQKDe6gKN9DQz_sijqZeM0JrtsKDRSc9DKE_L9l?platform=workbuddy"
+      }
+    ]
+  },
+  {
+    "name": "好孩子不看",
+    "children": [
+      {
+        "name": "番剧",
+        "children": [
+          {
+            "name": "以图搜片｜图片搜AV｜截图识别番号｜全球首个日本AV识图搜索引擎",
+            "url": "https://whos.tv/"
+          }
+        ]
+      },
+      {
+        "name": "里番"
+      },
+      {
+        "name": "圣杯测评",
+        "children": [
+          {
+            "name": "阿鉴评测 – 全网最中立、最客观的飞机杯评测网站",
+            "url": "https://www.ajianpingce.com/"
+          }
+        ]
       }
     ]
   },
