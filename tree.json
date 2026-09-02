@@ -237,6 +237,15 @@
         ]
       },
       {
+        "name": "运维",
+        "children": [
+          {
+            "name": "Cloudflare-drop",
+            "url": "https://www.cloudflare.com/drop/"
+          }
+        ]
+      },
+      {
         "name": "匿名邮箱",
         "children": [
           {
@@ -307,6 +316,15 @@
           {
             "name": "Linuxdo",
             "url": "https://linux.do/"
+          }
+        ]
+      },
+      {
+        "name": "Random博客",
+        "children": [
+          {
+            "name": "code秘密花园",
+            "url": "https://mmh1.top/#/ai-knowledge"
           }
         ]
       },
@@ -441,6 +459,10 @@
               {
                 "name": "网络空间测绘",
                 "url": "https://fofa.info/"
+              },
+              {
+                "name": "Network test",
+                "url": "https://nt.u1.pw/"
               }
             ]
           }
@@ -589,6 +611,19 @@
         ]
       },
       {
+        "name": "AI日报",
+        "children": [
+          {
+            "name": "AIHOT",
+            "url": "https://aihot.virxact.com/"
+          },
+          {
+            "name": "trend",
+            "url": "https://trendradar.sandev.cc/zh/docs/quick-start/"
+          }
+        ]
+      },
+      {
         "name": "AI search",
         "children": [
           {
@@ -686,6 +721,14 @@
             "url": "https://www.ajianpingce.com/"
           }
         ]
+      },
+      {
+        "name": "Porndude",
+        "url": "https://theporndude.com/zh"
+      },
+      {
+        "name": "Topporn",
+        "url": "https://toppornsites.net/zh-CN/"
       }
     ]
   },
