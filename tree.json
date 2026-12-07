@@ -15,7 +15,7 @@
           },
           {
             "name": "大师兄影视",
-            "url": "shturl.cc/cBTAFH3sZF"
+            "url": "https://shturl.cc/cBTAFH3sZF"
           },
           {
             "name": "LIBVIO",
@@ -170,7 +170,7 @@
           },
           {
             "name": "网盘直链下载助手使用说明",
-            "url": "youxiaohou.com/install.html"
+            "url": "https://youxiaohou.com/install.html"
           }
         ]
       },
@@ -380,6 +380,10 @@
             "name": "IP quality",
             "children": [
               {
+                "name": "IPPure",
+                "url": "https://ippure.com/"
+              },
+              {
                 "name": "ipsuper",
                 "url": "https://ipsuper.com/"
               }
@@ -506,8 +510,12 @@
         "name": "网盘推广",
         "children": [
           {
-            "name": "聚合KOC",
-            "url": "https://jkkoc.com:9090/#/"
+            "name": "聚合KOC网页版",
+            "url": "https://hxkoc.com/login"
+          },
+          {
+            "name": "聚客KOC H5",
+            "url": "https://hxkoc.com:9090/#/"
           },
           {
             "name": "聚客KOC邀请",
@@ -552,10 +560,6 @@
           {
             "name": "神隐AI",
             "url": "https://shenwenai.com/"
-          },
-          {
-            "name": "openmodel",
-            "url": "https://www.openmodel.ai/"
           }
         ]
       },
@@ -586,6 +590,10 @@
           {
             "name": "CPA",
             "url": "https://github.com/router-for-me/CLIProxyAPI"
+          },
+          {
+            "name": "magpie",
+            "url": "https://github.com/yetone/magpie"
           }
         ]
       },
@@ -637,6 +645,10 @@
           {
             "name": "exa search api",
             "url": "https://exa.ai/docs/reference/team-management/get-api-key"
+          },
+          {
+            "name": "Octen",
+            "url": "https://octen.ai/"
           }
         ]
       },
@@ -680,6 +692,10 @@
           {
             "name": "arena",
             "url": "https://arena.ai/leaderboard/agent"
+          },
+          {
+            "name": "AA",
+            "url": "https://artificialanalysis.ai/"
           }
         ]
       },
@@ -702,7 +718,7 @@
     "name": "好孩子不看",
     "children": [
       {
-        "name": "番剧",
+        "name": "番剧识别",
         "children": [
           {
             "name": "以图搜片｜图片搜AV｜截图识别番号｜全球首个日本AV识图搜索引擎",
@@ -711,7 +727,13 @@
         ]
       },
       {
-        "name": "里番"
+        "name": "里番",
+        "children": [
+          {
+            "name": "Hanime1",
+            "url": "https://hanime1.me"
+          }
+        ]
       },
       {
         "name": "圣杯测评",
@@ -723,12 +745,17 @@
         ]
       },
       {
-        "name": "Porndude",
-        "url": "https://theporndude.com/zh"
-      },
-      {
-        "name": "Topporn",
-        "url": "https://toppornsites.net/zh-CN/"
+        "name": "色情网站聚合入口",
+        "children": [
+          {
+            "name": "Topporn",
+            "url": "https://toppornsites.net/zh-CN/"
+          },
+          {
+            "name": "Porndude",
+            "url": "https://theporndude.com/zh"
+          }
+        ]
       }
     ]
   },
